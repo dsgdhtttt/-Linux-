@@ -1,4 +1,4 @@
-学完电商亿级流量运维课程，拆解 Linux 集群高可用搭建核心技术
+亿级流量电商架构 Linux 高可用高并发实战运维课程方案
 - [大型资源站xingkeit.top](http://xingkeit.top/)
 
 
