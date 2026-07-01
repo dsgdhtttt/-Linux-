@@ -1,4 +1,4 @@
-# -Linux-
+学完电商亿级流量运维课程，拆解 Linux 集群高可用搭建核心技术
 - [大型资源站xingkeit.top](http://xingkeit.top/)
 
 
